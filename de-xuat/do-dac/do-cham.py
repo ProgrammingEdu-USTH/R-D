@@ -8,7 +8,7 @@ Bản nào lọt thì chạy tiếp trên 200 đầu vào sinh từ chính các 
 "khong-thay-khac" gồm cả bản sửa mà không đổi hành vi. Đầu vào sinh ra có thể nằm ngoài đề, nên số
 "chi-dau-vao-la" phải đọc từng dòng trước khi kết luận. Bỏ bài vẽ hình, giao diện và bài cần tệp dữ liệu.
 """
-import ast,copy,io,json,random,signal,sys,contextlib,collections,warnings
+import ast,copy,io,json,os,random,tempfile,signal,sys,contextlib,collections,warnings
 from multiprocessing import Pool
 import numpy, pandas  # nạp trước khi chia tiến trình: nạp lần đầu lâu hơn hạn 0,5 giây của mỗi lượt chạy
 warnings.filterwarnings('ignore')
@@ -90,6 +90,7 @@ def bai(l):
         ra.append((ten,'chi-dau-vao-la' if x is not None else 'khong-thay-khac',x,b))
     return ma,'ok:%d'%len(la),ra
 if __name__=='__main__':
+    os.chdir(tempfile.mkdtemp())  # vài bài ghi tệp ra thư mục đang đứng
     B=[l for l in L if (l['content_json'].get('step_4') or {}).get('tests') and l['lesson_code'][:2] not in('VZ','TH','GU') and not l['content_json']['step_4'].get('dataFiles')]
     with Pool() as p: K=p.map(bai,B,chunksize=1)
     c=collections.Counter(); loai=collections.Counter(); hong=set(); chay_duoc=0; it=[]
