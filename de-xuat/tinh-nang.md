@@ -1,6 +1,6 @@
 # Tính năng và cải tiến
 
-Cả năm mục là **đề xuất, chưa ai duyệt**. Các phác thảo chưa có mã đứng sau.
+Mục A tới E là **đề xuất, chưa ai duyệt**, các phác thảo chưa có mã đứng sau. Mục F là **bản nháp**: đã dựng và chạy được, chưa ai duyệt gộp.
 
 ## A. Máy chấm SQL cho khoá Database
 
@@ -85,7 +85,7 @@ Ca cố định đã đủ tốt với lỗi gõ nhầm. Chúng yếu với các
 
 ![Phác thảo mô phỏng hàng đợi](hinh/he-thong.jpg)
 
-**Vấn đề.** Bản nháp Lộ trình có nút "Thử cho hỏng", nhưng mỗi lần bấm kể một câu chuyện viết sẵn. Hàng đợi và kệ để sẵn (cache) chưa có bài nào phù hợp.
+**Vấn đề.** Trang Lộ trình có nút "Thử cho hỏng", nhưng mỗi lần bấm kể một câu chuyện viết sẵn. Hàng đợi và kệ để sẵn (cache) chưa có bài nào phù hợp.
 
 **Đề xuất.** Người học đổi bản vẽ, đoán kết quả, rồi máy tính lại từ chính bản vẽ đó. Với 300 đơn trong 10 giây và một máy làm 5 đơn mỗi giây:
 
@@ -116,3 +116,21 @@ Bài học là mỗi lựa chọn đều có cái giá, không có bản vẽ n�
 **Đo bằng gì.** Số lần tìm được đầu vào làm hỏng, và số lần nghi oan đoạn mã đúng. Phải nhìn cả hai, vì người nghi mọi thứ sẽ có con số đầu rất cao.
 
 **Người cần duyệt.** Founder, sau khi có kết quả buổi thử.
+
+## F. Màn "Thử 90 giây" cho người mới gặp
+
+![Màn Thử 90 giây](hinh/thu-90-giay.jpg)
+
+*Chụp ngày 24/12/2026 từ bản dựng của [pe-usth#186](https://github.com/ProgrammingEdu-USTH/pe-usth/pull/186), sau khi bấm "Chạy mã này".*
+
+**Vấn đề.** Ở một buổi giới thiệu, người xem chỉ dừng lại một hai phút và mạng thường không ổn định. Họ thấy từng màn riêng lẻ, không kịp thấy một lần làm sai ở chỗ này đổi được gợi ý ở chỗ khác.
+
+**Bản nháp.** Người xem chạy đoạn mã sai của một học viên mẫu bằng Python thật trong trình duyệt. Góc học, Đấu trường và Kệ cúp cùng đổi gợi ý theo đúng lỗi đó. Sửa mã xong thì cả ba trở lại như cũ. Ba gợi ý do chính các phần đó tính ra, không viết sẵn cho màn này. Màn ghi rõ học viên là do nhóm dựng.
+
+**Đo thử.** Mở trang, chờ Python tải xong, ngắt mạng rồi cho máy bấm mười lượt liền: cả mười lượt đều ra kết quả, không có lời gọi nào tới máy chủ.
+
+**Đo bằng gì.** Mời 10 người chưa biết PE làm thử, rồi nhờ họ kể lại PE vừa làm gì. Đạt khi 8 người kể đúng.
+
+**Giới hạn.** Phải mở trang khi còn mạng. Mất mạng mà tải lại trang thì không lên. Chưa thử trên điện thoại thật và chưa có người lạ nào làm thử.
+
+**Người cần duyệt.** Founder. Khi gộp, màn nằm ở địa chỉ `/thu-90-giay`.

@@ -4,7 +4,7 @@
 
 ![Sáu màn cạnh nhau](hinh/mot-nha-hai-kieu.jpg)
 
-*Chụp ngày 24/12/2026. Hàng trên: Góc học, kệ sách, lộ trình (bản nháp). Hàng dưới: sổ kỹ năng (bản nháp), Bàn thí nghiệm, Đăng nhập.*
+*Chụp ngày 24/12/2026. Hàng trên: Góc học, kệ sách, lộ trình. Hàng dưới: sổ kỹ năng (bản nháp), Bàn thí nghiệm, Đăng nhập.*
 
 **Vấn đề.** Góc học và kệ sách là tranh vẽ mực, ánh đèn ấm. Bàn thí nghiệm lại nền trắng, nút xanh dương, thanh menu khác. Đăng nhập là hộp trắng trên ảnh mờ. Đi từ Góc học sang hai màn này giống như sang một trang web khác.
 
@@ -29,15 +29,15 @@
 
 ![Lộ trình bảng ghim](hinh/lo-trinh-bang-ghim.jpg)
 
-*Chụp từ bản dựng của pe-usth#173, người học mẫu.*
+*Chụp ngày 24/12/2026 từ bản dựng của [pe-usth#173](https://github.com/ProgrammingEdu-USTH/pe-usth/pull/173), trước khi gộp. Người học trong hình là mẫu.*
 
 **Đã chốt.** Trang Lộ trình phải giống tấm bảng treo cạnh cửa sổ trong Góc học. Nội dung là dựng hạ tầng và kiến trúc của một hệ thống, không phải chọn ngôn ngữ. Người học tự sửa được đường đi của mình.
 
-**Bản nháp.** Bản vẽ hệ thống ở giữa. Bên trái là một bài nên học tiếp kèm một câu lý do. Mỗi vật trên bản vẽ là một bước, có số bài đã qua.
+**Đang chạy** ở [trang Lộ trình](https://www.programmingedu.io.vn/lo-trinh) từ 24/12/2026. Bản vẽ hệ thống ở giữa. Bên trái là một bài nên học tiếp kèm một câu lý do. Mỗi vật trên bản vẽ là một bước, có số bài đã qua.
 
 **Chưa xong.** Trang có 17 bước. Theo bảng khai trong mã, 6 bước đủ bài, 7 bước có một phần, 4 bước chưa có bài phù hợp (use case, đo, hàng đợi, kệ để sẵn). Tab "Toàn khoá" và "Project ở giữa" mới có khung bảng, bên trong vẫn là hình cũ.
 
-**Cần quyết.** Hình này đã đúng ý chưa, và có gộp #173 không.
+**Cần góp ý.** Chỗ nào trên trang còn khó hiểu, và có nên vẽ lại hai tab kia theo cùng kiểu không.
 
 ## 3. Quán Mây vẽ lại
 
@@ -55,7 +55,7 @@
 
 ![Sổ kỹ năng](hinh/so-tay.jpg)
 
-*Bản xem thử, dữ liệu người học là giả.*
+*Bản xem thử, dữ liệu người học là giả. Mã ở [pe-usth#185](https://github.com/ProgrammingEdu-USTH/pe-usth/pull/185), chưa gộp.*
 
 **Vấn đề.** Học xong 18 bài không có nghĩa là tự viết được. Gộp hai thứ vào một thanh phần trăm thì người học không biết mình đang ở đâu.
 
