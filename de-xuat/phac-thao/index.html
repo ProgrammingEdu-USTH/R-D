@@ -1,0 +1,105 @@
+<!doctype html><html lang="vi"><meta charset="utf-8">
+<!-- Mã của năm phác thảo ở ../hinh/. Phông và nền lấy từ pe-usth: đặt liên kết `pub` cạnh tệp này trỏ tới pe-usth/frontend/public rồi mở bằng trình duyệt. -->
+<style>
+@font-face{font-family:Hand;src:url(pub/static/fonts/patrick-hand/patrick-hand-vietnamese-400-normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:Hand;src:url(pub/static/fonts/patrick-hand/patrick-hand-latin-400-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F,U+2190-21FF}
+@font-face{font-family:BVN;font-weight:400;src:url(pub/static/fonts/be-vietnam-pro/be-vietnam-pro-vietnamese-400-normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:BVN;font-weight:400;src:url(pub/static/fonts/be-vietnam-pro/be-vietnam-pro-latin-400-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:BVN;font-weight:600;src:url(pub/static/fonts/be-vietnam-pro/be-vietnam-pro-vietnamese-600-normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:BVN;font-weight:600;src:url(pub/static/fonts/be-vietnam-pro/be-vietnam-pro-latin-600-normal.woff2);unicode-range:U+0000-00FF,U+2000-206F}
+:root{--muc:#33201a;--nhat:#6d5347;--giay:#fdf8ea;--vang:#ffc55a;--hong:#fbd0c8;--nho:#ffe08a;--do:#b3402a;--xanh:#2c6e49;--ma:#231a2e}
+*{box-sizing:border-box;margin:0}body{background:#111;font:16px/1.5 BVN,sans-serif;color:var(--muc);width:1200px}
+.canh{position:relative;width:1200px;height:750px;overflow:hidden;background:#1b1226;margin-bottom:30px}
+.phong{position:absolute;inset:0;background:url(pub/goc-hoc/room.webp) 34% 20%/1500px auto;filter:brightness(.62)}
+.go{position:absolute;inset:150px 0 0;background:linear-gradient(#0000,#0003),url(pub/lo-trinh/ban.webp);border-top:3px solid #2a1610;box-shadow:0 -10px 40px #0006}
+.tren{position:absolute;top:18px;left:0;right:0;display:flex;justify-content:center;gap:2px}
+.tren span{padding:9px 15px;color:#e9dcd0;font-size:14px;background:#22172fd9}.tren span:first-child{border-radius:22px 0 0 22px}.tren span:last-child{border-radius:0 22px 22px 0}
+.tren .day{background:var(--giay);color:var(--muc);font-weight:600;border-radius:18px}
+.nhan{position:absolute;right:14px;bottom:12px;font-size:13px;color:#fff;background:#1a1020d9;padding:5px 11px;border-radius:6px}
+h2{font:400 31px/1.15 Hand;letter-spacing:.1px}.h3{font:400 22px/1.25 Hand}
+.to{position:absolute;background:var(--giay);border:2px solid var(--muc);border-radius:5px;box-shadow:5px 7px 0 #0003;padding:20px 22px}
+.ghim{position:absolute;top:-10px;left:50%;width:19px;height:19px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ff9a86,#c8382a 60%);border:2px solid var(--muc)}
+.man{position:absolute;background:var(--ma);border:3px solid var(--muc);border-radius:14px;box-shadow:6px 9px 0 #0004;color:#f3eadc;padding:14px 0 0;overflow:hidden}
+.man .tep{font-size:13px;color:#c9b8cf;padding:0 20px 10px;border-bottom:1px solid #ffffff1f}
+pre{font:15.5px/1.75 'DejaVu Sans Mono',monospace;padding:14px 20px;white-space:pre}
+.k{color:#f7a86c}.s{color:#a8d08d}.n{color:#8fc7ea}.c{color:#9c8ba6}
+.nut{display:inline-block;border:2px solid var(--muc);border-radius:9px;background:#fffdf5;font:400 20px/1 Hand;padding:12px 18px;box-shadow:2px 3px 0 var(--muc);color:var(--muc)}.nut.v{background:var(--vang)}
+.mo{color:var(--nhat);font-size:14.5px}table{border-collapse:collapse;font-size:15.5px}td,th{padding:7px 15px;border-bottom:1.5px solid #33201a33;text-align:left}th{font-weight:600;font-size:14px;color:var(--nhat)}td.so,th.so{text-align:right;font-variant-numeric:tabular-nums}
+.thieu td{background:var(--hong)}code{font:15px 'DejaVu Sans Mono',monospace;background:#33201a14;padding:2px 6px;border-radius:4px}
+.a{background:#ffc55a55}.b{background:#8fc7ea44}.d{background:#a8d08d44}.a,.b,.d{border-radius:3px;padding:2px 3px}
+svg text{font-family:BVN}
+</style><body>
+
+<section class="canh" id="ban-thi-nghiem" style="height:700px"><div class="phong"></div><div class="go"></div>
+<div class="tren"><span>Học tiếp</span><span class="day">Bàn thí nghiệm</span><span>Máy tính</span><span>Lộ trình</span><span>Khoá học</span><span>Ôn tập</span></div>
+<div class="man" style="left:50px;top:92px;width:640px;height:480px"><div class="tep">main.py</div><pre><span class="c"># Chia tiền trà sữa cho cả nhóm.</span>
+tong_tien = <span class="n">120000</span>
+so_ban = <span class="n">4</span>
+
+moi_ban = tong_tien / so_ban
+<span class="k">print</span>(<span class="s">"Mỗi bạn trả"</span>, moi_ban, <span class="s">"đồng"</span>)</pre></div>
+<div style="position:absolute;left:50px;top:602px;display:flex;gap:14px"><span class="nut v">Chạy</span><span class="nut">Thử cho hỏng</span><span class="nut">Xem từng bước</span></div>
+<div class="to" style="left:730px;top:110px;width:410px;height:215px;transform:rotate(-.6deg)"><i class="ghim"></i><h2>Kết quả</h2><pre style="padding:12px 0;color:var(--muc)">Mỗi bạn trả 30000.0 đồng</pre><p class="mo">Chạy xong. Thử đổi <code>so_ban</code> thành 0 xem điều gì xảy ra.</p></div>
+<div class="to" style="left:755px;top:362px;width:375px;background:var(--nho);transform:rotate(.8deg)"><i class="ghim"></i><p class="mo">Dự án gợi ý, khoảng 10 phút</p><h2 style="margin:4px 0 6px">Đồng hồ bài hát</h2><p style="font-size:15px">Hợp với bạn vì bạn vừa học xong phép chia lấy dư.</p><div style="margin-top:14px;display:flex;gap:12px"><span class="nut v">Bắt đầu</span><span class="nut">Dự án khác</span></div></div>
+<div class="nhan">Phác thảo, chưa dựng</div></section>
+
+<section class="canh" id="vi-sao" style="height:640px"><div class="phong"></div><div class="go"></div>
+<div class="tren"><span class="day">Bài 16: Hàm, giá trị trả về và docstring</span></div>
+<div class="man" style="left:50px;top:92px;width:520px;height:250px"><div class="tep">Bài của bạn</div><pre><span class="k">def</span> solve(data):
+    <span class="k">if</span> <span class="k">not</span> data:
+        <span class="k">return</span> <span class="k">None</span>
+    <span class="k">return</span> (min(data) + max(data)) / <span class="n">2</span></pre></div>
+<div class="to" style="left:50px;top:372px;width:520px;height:168px"><p class="h3">Đề: trả về trung bình của danh sách thời gian chờ.</p><p style="margin-top:12px"><b style="color:var(--xanh)">✓ Đạt 4/4 ca của bài</b></p><p class="mo" style="margin-top:6px">[4, 6, 8] ra 6. [2.5] ra 2.5. Danh sách rỗng ra None. [0, 3] ra 1.5.</p></div>
+<div class="to" style="left:610px;top:100px;width:540px;height:464px"><i class="ghim"></i><h2>Còn một danh sách làm bài bạn ra khác</h2><p class="mo" style="margin:6px 0 16px">Máy vừa thử thêm nhiều danh sách và tìm trường hợp nhỏ nhất còn sai.</p>
+<table style="width:100%"><tr><th>Đầu vào</th><td class="so"><code>[0, 0, 1]</code></td></tr><tr class="thieu"><th>Bài của bạn trả về</th><td class="so"><b>0.5</b></td></tr><tr><th>Trung bình đúng</th><td class="so"><b>0.333…</b></td></tr></table>
+<p class="h3" style="margin:22px 0 6px">Vì sao [4, 6, 8] đúng mà [0, 0, 1] lại sai?</p><p style="font-size:15px">Thử tính tay cả hai. Số nào trong [0, 0, 1] chưa được bài bạn dùng tới?</p>
+<p class="mo" style="margin:14px 0 20px">Máy chưa chắc dòng nào sai nên chỉ đưa bằng chứng, không đoán.</p><span class="nut v">Sửa bài</span> &nbsp; <span class="nut">Chạy thử danh sách này</span></div>
+<div class="nhan">Phác thảo. Đề và 4 ca là bài PY16 thật, cách làm sai do nhóm viết</div></section>
+
+<section class="canh" id="sql" style="height:672px"><div class="phong"></div><div class="go"></div>
+<div class="tren"><span class="day">Khoá Database: ghép bảng</span></div>
+<div class="man" style="left:50px;top:92px;width:600px;height:290px"><div class="tep">Câu lệnh của bạn</div><pre style="font-size:14.5px"><span class="k">SELECT</span> c.customer_name,
+       <span class="k">SUM</span>(i.quantity * i.unit_price
+           * (<span class="n">1</span> - i.discount)) <span class="k">AS</span> doanh_thu
+<span class="k">FROM</span> customers c
+<span class="k">JOIN</span> orders o <span class="k">ON</span> o.customer_id = c.customer_id
+<span class="k">JOIN</span> order_items i <span class="k">ON</span> i.order_id = o.order_id
+<span class="k">GROUP BY</span> c.customer_id;</pre></div>
+<div class="to" style="left:50px;top:408px;width:600px;height:204px"><p class="h3">Đề: doanh thu của từng khách. Khách chưa mua gì thì ghi 0.</p><p style="margin:14px 0 18px;font-size:15px">Viết cách nào cũng được. Máy chạy câu lệnh của bạn trên dữ liệu của cửa hàng và trên một bộ dữ liệu khác, rồi so từng hàng kết quả.</p><span class="nut v">Chạy lại</span></div>
+<div class="to" style="left:690px;top:100px;width:460px;height:512px"><i class="ghim"></i><h2>Thiếu 2 hàng</h2><p class="mo" style="margin:4px 0 12px">Hai hàng có An và Binh đã đúng.</p>
+<table style="width:100%"><tr><th>Khách</th><th class="so">Của bạn</th><th class="so">Cần có</th></tr><tr><td>An</td><td class="so">198</td><td class="so">198</td></tr><tr><td>Binh</td><td class="so">50</td><td class="so">50</td></tr><tr class="thieu"><td>Chi</td><td class="so">không có hàng</td><td class="so">0</td></tr><tr class="thieu"><td>Dung</td><td class="so">không có hàng</td><td class="so">0</td></tr></table>
+<p class="h3" style="margin:22px 0 6px">Chi và Dung giống nhau ở điểm nào?</p><p style="font-size:15px;margin-bottom:20px">Tìm hai bạn ấy trong bảng <code>orders</code> rồi trong bảng <code>order_items</code>.</p><span class="nut">Mở hai bảng</span></div>
+<div class="nhan">Phác thảo. Số trong bảng do chạy thật trên dữ liệu pe_shop của khoá</div></section>
+
+<section class="canh" id="hai-cach" style="height:676px"><div class="phong"></div><div class="go"></div>
+<div class="tren"><span class="day">Bài 14: For, range và biến tích lũy</span></div>
+<div class="to" style="left:50px;top:88px;width:1100px;height:88px;padding:16px 24px"><h2>Bài bạn đã đạt. Đây là một cách làm khác, cũng đúng.</h2><p class="mo">Cùng màu là cùng một việc. Không cách nào được điểm cao hơn.</p></div>
+<div class="to" style="left:50px;top:206px;width:530px;height:222px"><i class="ghim"></i><p class="h3">Cách của bạn: cộng dồn ngay</p><pre style="padding:14px 0"><span class="a">total = 0</span>
+for weight in weights:
+    <span class="b">if weight &gt;= 3:</span>
+        <span class="d">total += weight</span></pre></div>
+<div class="to" style="left:620px;top:206px;width:530px;height:222px"><i class="ghim"></i><p class="h3">Cách khác: gom lại rồi mới cộng</p><pre style="padding:14px 0"><span class="a">lon = []</span>
+for weight in weights:
+    <span class="b">if weight &gt;= 3:</span>
+        lon.append(weight)
+<span class="d">total = sum(lon)</span></pre></div>
+<div class="to" style="left:50px;top:458px;width:1100px;height:158px;background:var(--nho)"><p class="h3">Giờ quán muốn biết thêm: có bao nhiêu kiện lớn?</p><p style="font-size:15px;margin:4px 0 16px">Bạn sửa cách nào thì phải thêm ít dòng hơn? Chọn một cách rồi sửa thử, máy chạy để kiểm.</p><span class="nut v">Sửa cách của tôi</span> &nbsp; <span class="nut">Sửa cách kia</span> &nbsp; <span class="nut">Để sau</span></div>
+<div class="nhan">Phác thảo. Đề là bài PY14 thật, hai cách đều đã chạy đúng</div></section>
+
+<section class="canh" id="he-thong" style="height:700px"><div class="phong"></div><div class="go"></div>
+<div class="tren"><span>Học tiếp</span><span>Bàn thí nghiệm</span><span>Máy tính</span><span class="day">Lộ trình</span><span>Khoá học</span><span>Ôn tập</span></div>
+<div class="to" style="left:50px;top:92px;width:390px;height:545px"><i class="ghim"></i><h2>300 đơn trong 10 giây</h2><p style="font-size:15px;margin:8px 0 18px">Một máy làm được 5 đơn mỗi giây. Bạn sửa bản vẽ, máy tính chạy lại.</p>
+<p class="h3">Bản vẽ của bạn</p><p style="margin:10px 0 0;display:grid;gap:12px"><span class="nut">Số máy: &nbsp; 1 &nbsp; <b>2</b></span><span class="nut" style="background:#d9efd9">✓ Hàng đợi</span></p>
+<p class="h3" style="margin-top:24px">Đoán trước khi chạy</p><p style="font-size:15px;margin:6px 0 18px">Khách cuối cùng phải chờ bao lâu?</p><span class="nut" style="width:120px">20 giây</span> &nbsp; <span class="nut v">Chạy</span></div>
+<div class="to" style="left:475px;top:92px;width:675px;height:545px"><p class="h3">Số đơn đang chờ theo thời gian</p><svg id="bd" width="630" height="330"></svg><table id="bang" style="width:100%;font-size:14.5px"></table></div>
+<div class="nhan">Phác thảo. Số do một mô phỏng đơn giản tính ra, không phải đo máy thật</div></section>
+<script>
+const mp=(may,suc)=>{let cho=0,xong=0,rot=0,cuoi=0,d=[],vao=0,ds=[];const dt=.1;for(let t=0;t<=70+1e-9;t+=dt){if(vao<300&&t<10-1e-9){for(let i=0;i<3;i++){vao++;if(cho<suc){cho++}else rot++}}d.push([t,cho]);const lam=Math.min(cho,may*5*dt);cho-=lam;xong+=lam;if(cho>1e-6)cuoi=t+dt}return{d,xong:Math.round(xong),rot,cuoi:Math.round(cuoi)}};
+const K=[['Một máy, chỗ chờ 40 đơn',mp(1,40),'#b3402a'],['Một máy, có hàng đợi',mp(1,1e9),'#1f6fa8'],['Hai máy, có hàng đợi',mp(2,1e9),'#7a5a00']];window.K=K.map(k=>[k[0],k[1].xong,k[1].rot,k[1].cuoi]);
+const X=t=>44+t*8.1,Y=v=>296-v*1.02;let s='';for(const v of[0,100,200])s+=`<line x1="44" x2="612" y1="${Y(v)}" y2="${Y(v)}" stroke="#33201a22"/><text x="36" y="${Y(v)+5}" font-size="13" fill="#6d5347" text-anchor="end">${v}</text>`;
+for(const t of[0,10,20,30,40,50,60])s+=`<text x="${X(t)}" y="318" font-size="13" fill="#6d5347" text-anchor="middle">${t}${t==60?' giây':''}</text>`;
+for(const[,r,m]of K)s+=`<polyline fill="none" stroke="${m}" stroke-width="2" stroke-linejoin="round" points="${r.d.filter(p=>p[0]<=r.cuoi+.2).map(p=>X(p[0]).toFixed(1)+','+Y(p[1]).toFixed(1)).join(' ')}"/>`;
+const nh=(x,y,c,t)=>`<circle cx="${x}" cy="${y-4}" r="5" fill="${c}"/><text x="${x+11}" y="${y}" font-size="14" fill="#33201a">${t}</text>`;
+s+=nh(X(27),Y(182),K[1][2],K[1][0])+nh(X(25.5),Y(50),K[2][2],K[2][0])+nh(X(15.2),Y(14),K[0][2],'40 chỗ chờ');bd.innerHTML=s;
+bang.innerHTML='<tr><th>Bản vẽ</th><th class="so">Làm xong</th><th class="so">Bị rớt</th><th class="so">Xong đơn cuối lúc</th></tr>'+K.map(k=>`<tr><td><i style="display:inline-block;width:11px;height:11px;border-radius:6px;margin-right:8px;background:${k[2]}"></i>${k[0]}</td><td class="so">${k[1].xong}</td><td class="so">${k[1].rot}</td><td class="so">giây ${k[1].cuoi}</td></tr>`).join('');
+</script></body></html>
