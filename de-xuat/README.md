@@ -22,7 +22,7 @@ Mỗi mục mang một trong bốn nhãn:
 
 ## Tính năng và cải tiến ([chi tiết](tinh-nang.md))
 
-Mục A tới E là **đề xuất**, xếp theo thứ tự nên làm. Mục F là **bản nháp** đã dựng xong.
+Mục A tới E là **đề xuất**, xếp theo thứ tự nên làm. Mục F **đang chạy** từ 24/12/2026.
 
 | | Đề xuất | Vì sao | Làm nhỏ nhất |
 |---|---|---|---|
@@ -31,11 +31,11 @@ Mục A tới E là **đề xuất**, xếp theo thứ tự nên làm. Mục F l
 | C | Xem một cách giải khác sau khi đạt | Một bài có nhiều lời giải, web chưa cho thấy điều đó | 5 bài |
 | D | Vẽ hệ thống rồi chạy thử cho hỏng | 4 bước của lộ trình chưa có bài phù hợp | Một bài về hàng đợi |
 | E | Luyện soát mã AI thường xuyên | "Bắt lỗi AI" hiện chỉ làm được một lần | 10 đoạn mã mới |
-| F | Màn "Thử 90 giây" cho người mới gặp | Người xem chỉ dừng một hai phút nên không kịp thấy các phần của web nối với nhau | Đã dựng ở [pe-usth#186](https://github.com/ProgrammingEdu-USTH/pe-usth/pull/186), chờ duyệt |
+| F | Màn "Thử 90 giây" cho người mới gặp | Người xem chỉ dừng một hai phút nên không kịp thấy các phần của web nối với nhau | [Đang chạy](https://www.programmingedu.io.vn/thu-90-giay). Còn lại: mời 10 người lạ làm thử |
 
 ## Nên làm khi nào
 
-1. **Trước mốc đóng băng 28/12** ([pe-usth#19](https://github.com/ProgrammingEdu-USTH/pe-usth/issues/19)): không thêm tính năng mới. Chỉ chọn giao diện ở mục 3 và 4, quyết định có gộp mục F không, và bổ sung ca thử cho ba bài ở mục B.
+1. **Trước mốc đóng băng 28/12** ([pe-usth#19](https://github.com/ProgrammingEdu-USTH/pe-usth/issues/19)): không thêm tính năng mới. Chỉ chọn giao diện ở mục 3 và 4, mời người lạ làm thử mục F, và bổ sung ca thử cho ba bài ở mục B.
 2. **Sau 03/01/2027**: làm A trước vì đó là chỗ trống lớn nhất. Mục 1 làm song song được vì không đụng phần chấm.
 3. **B, C, D, E**: chọn lại sau khi có phản hồi của người học thật.
 
